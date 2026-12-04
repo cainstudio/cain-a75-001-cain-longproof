@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 23111,
+      "sha256": "acdc2d3b12b401edbcf3c28a1d556388be1e00cf5658d20b24ce188c67cc45b3"
+    },
+    "report.md": {
+      "bytes": 1282,
+      "sha256": "ffd8df80397166cf66c1e88292f9cf39a9e8e5b5a855cccdbb4c98526c317514"
+    }
+  },
+  "created_at": "2026-12-04T11:08:15Z",
+  "engine": "longrun_attestation",
+  "engine_module": "cain_a75_engines/longrun/engine.py",
+  "name": "Long-Run Engineering Attestation",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-001",
+  "status": "DELIVERABLE"
+}
